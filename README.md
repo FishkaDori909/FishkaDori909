@@ -5,5 +5,5 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=FishkaDori909&theme=github-dark&hide_border=true&area=true&radius=8" width="600" alt="contribution graph" />
+  <img src="https://github-readme-stats.vercel.app/api?username=FishkaDori909&show_icons=true&theme=github_dark&hide_border=true" width="420" alt="GitHub stats" />
 </p>
